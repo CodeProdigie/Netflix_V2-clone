@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Syne:wght@700;800&display=swap\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"https://image.tmdb.org/t/p/original/56v2KjBlU4XaOv9rVYEQypROD7P.jpg\")",
+      "Bash(start \"c:\\\\Users\\\\ABC\\\\Desktop\\\\Calculator\\\\index.html\")",
+      "Bash(dir \"c:\\\\Users\\\\ABC\\\\Desktop\\\\Calculator\\\\\" /b)",
+      "Bash(start \"c:\\\\Users\\\\ABC\\\\Desktop\\\\Calculator\\\\browse.html\")",
+      "Bash(start \"c:\\\\Users\\\\ABC\\\\Desktop\\\\Calculator\\\\friends.html\")",
+      "Bash(start \"c:\\\\Users\\\\ABC\\\\Desktop\\\\Calculator\\\\watchlist.html\")",
+      "Bash(start index.html)"
+    ]
+  }
+}
